@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <section class="campus">
+        <nav>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-solid fa-xmark" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="sobre-mi.html">ABOUT ME</a></li>
+                    <li><a href="galeria.html">GALLERY</a></li>
+                    <li><a href="contacto.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-solid fa-bars" onclick="showMenu()"></i>
+        </nav>
+
+        <h1>Galeria</h1>
+
+        <div class="container">
+            <div class="cover-stage" id="coverStage">
+                <img id="coverImg" src="" alt="Portada de carpeta">
+            </div>
+
+            <div class="folder-stage" id="folderStage" hidden>
+                <div class="folder-cover">
+                    <img id="folderCoverImg" src="" alt="Imagen principal">
+                </div>
+                <div class="folder-grid" id="folderGrid"></div>
+            </div>
+
+            <div class="buttons">
+                <button type="button" class="prev" aria-label="Anterior"></button>
+                <button type="button" class="action-btn" id="actionBtn">ENTER</button>
+                <button type="button" class="next" aria-label="Siguiente"></button>
+            </div>
+        </div>
+
+        <div class="lightbox" id="lightbox" hidden>
+            <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+            <button type="button" class="lightbox-zoom" id="lightboxZoom">Zoom: 1x</button>
+            <img id="lightboxImg" src="" alt="Vista ampliada">
+        </div>
+    </section>
+
+<script src="index.js"></script>
+<script src="nav.js"></script>
+<script src="gallery.js"></script>
+
+</body>
+</html>

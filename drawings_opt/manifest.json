@@ -1,0 +1,123 @@
+{
+  "folders": [
+    {
+      "id": "drawing1",
+      "title": "drawing1",
+      "cover": "drawings_opt/drawing1/cover.webp",
+      "photos": [
+        "drawings_opt/drawing1/01.webp",
+        "drawings_opt/drawing1/02.webp",
+        "drawings_opt/drawing1/03.webp",
+        "drawings_opt/drawing1/04.webp",
+        "drawings_opt/drawing1/05.webp"
+      ]
+    },
+    {
+      "id": "drawing2",
+      "title": "drawing2",
+      "cover": "drawings_opt/drawing2/cover.webp",
+      "photos": [
+        "drawings_opt/drawing2/02.webp",
+        "drawings_opt/drawing2/03.webp",
+        "drawings_opt/drawing2/04.webp",
+        "drawings_opt/drawing2/05.webp",
+        "drawings_opt/drawing2/06.webp",
+        "drawings_opt/drawing2/07.webp"
+      ]
+    },
+    {
+      "id": "drawing3",
+      "title": "drawing3",
+      "cover": "drawings_opt/drawing3/cover.webp",
+      "photos": [
+        "drawings_opt/drawing3/02.webp",
+        "drawings_opt/drawing3/03.webp",
+        "drawings_opt/drawing3/04.webp",
+        "drawings_opt/drawing3/05.webp",
+        "drawings_opt/drawing3/06.webp",
+        "drawings_opt/drawing3/07.webp",
+        "drawings_opt/drawing3/08.webp"
+      ]
+    },
+    {
+      "id": "drawing4",
+      "title": "drawing4",
+      "cover": "drawings_opt/drawing4/cover.webp",
+      "photos": [
+        "drawings_opt/drawing4/02.webp",
+        "drawings_opt/drawing4/03.webp",
+        "drawings_opt/drawing4/04.webp",
+        "drawings_opt/drawing4/05.webp",
+        "drawings_opt/drawing4/06.webp",
+        "drawings_opt/drawing4/07.webp"
+      ]
+    },
+    {
+      "id": "drawing5",
+      "title": "drawing5",
+      "cover": "drawings_opt/drawing5/cover.webp",
+      "photos": [
+        "drawings_opt/drawing5/02.webp",
+        "drawings_opt/drawing5/03.webp",
+        "drawings_opt/drawing5/04.webp",
+        "drawings_opt/drawing5/05.webp",
+        "drawings_opt/drawing5/06.webp"
+      ]
+    },
+    {
+      "id": "drawing6",
+      "title": "drawing6",
+      "cover": "drawings_opt/drawing6/cover.webp",
+      "photos": [
+        "drawings_opt/drawing6/02.webp",
+        "drawings_opt/drawing6/03.webp",
+        "drawings_opt/drawing6/04.webp",
+        "drawings_opt/drawing6/05.webp",
+        "drawings_opt/drawing6/06.webp",
+        "drawings_opt/drawing6/07.webp",
+        "drawings_opt/drawing6/08.webp"
+      ]
+    },
+    {
+      "id": "drawing7",
+      "title": "drawing7",
+      "cover": "drawings_opt/drawing7/cover.webp",
+      "photos": [
+        "drawings_opt/drawing7/02.webp",
+        "drawings_opt/drawing7/03.webp",
+        "drawings_opt/drawing7/04.webp",
+        "drawings_opt/drawing7/05.webp",
+        "drawings_opt/drawing7/06.webp",
+        "drawings_opt/drawing7/07.webp"
+      ]
+    },
+    {
+      "id": "drawing8",
+      "title": "drawing8",
+      "cover": "drawings_opt/drawing8/cover.webp",
+      "photos": [
+        "drawings_opt/drawing8/02.webp",
+        "drawings_opt/drawing8/03.webp",
+        "drawings_opt/drawing8/04.webp",
+        "drawings_opt/drawing8/05.webp",
+        "drawings_opt/drawing8/06.webp",
+        "drawings_opt/drawing8/07.webp"
+      ]
+    },
+    {
+      "id": "drawing9",
+      "title": "drawing9",
+      "cover": "drawings_opt/drawing9/cover.webp",
+      "photos": [
+        "drawings_opt/drawing9/02.webp",
+        "drawings_opt/drawing9/03.webp",
+        "drawings_opt/drawing9/04.webp",
+        "drawings_opt/drawing9/05.webp",
+        "drawings_opt/drawing9/06.webp",
+        "drawings_opt/drawing9/07.webp",
+        "drawings_opt/drawing9/08.webp",
+        "drawings_opt/drawing9/09.webp"
+      ]
+    }
+  ]
+}
